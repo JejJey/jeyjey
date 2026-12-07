@@ -481,6 +481,22 @@
   },
   {
     "league": "Bundesliga",
+    "utcDate": "2026-12-11T19:30:00Z",
+    "homeTeam": "Hamburger SV",
+    "awayTeam": "FC Schalke 04",
+    "homePosition": 11,
+    "awayPosition": 16,
+    "homeForm": "-",
+    "awayForm": "-",
+    "homeFormScore": 0,
+    "awayFormScore": 0,
+    "suggestion": "1.5 Üst",
+    "confidence": "Orta",
+    "riskLevel": "Orta",
+    "suggestionReason": "Güç farkı nedeniyle maçta en az iki gol çıkma ihtimali öne çıkıyor."
+  },
+  {
+    "league": "Bundesliga",
     "utcDate": "2026-12-12T14:30:00Z",
     "homeTeam": "SC Paderborn 07",
     "awayTeam": "SV 07 Elversberg",
@@ -622,22 +638,6 @@
     "confidence": "Düşük",
     "riskLevel": "Yüksek",
     "suggestionReason": "Veriler net ve güçlü bir düşük risk fırsatı vermiyor."
-  },
-  {
-    "league": "Bundesliga",
-    "utcDate": "2026-12-19T14:30:00Z",
-    "homeTeam": "SV 07 Elversberg",
-    "awayTeam": "Hamburger SV",
-    "homePosition": 10,
-    "awayPosition": 11,
-    "homeForm": "-",
-    "awayForm": "-",
-    "homeFormScore": 0,
-    "awayFormScore": 0,
-    "suggestion": "3.5 Alt",
-    "confidence": "Orta",
-    "riskLevel": "Orta",
-    "suggestionReason": "Takımlar birbirine yakın görünüyor, kontrollü maç ihtimali öne çıkıyor."
   },
   {
     "league": "Eredivisie",
